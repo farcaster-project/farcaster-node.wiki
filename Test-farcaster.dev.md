@@ -13,10 +13,7 @@ In this guide we will go through all the necessary steps to install and setup a 
 
 Get the Monero wallet cli [here](https://www.getmonero.org/downloads/#cli). Run it in stagenet mode with `./monero-wallet-cli --stagenet`. For Bitcoin testnet we recommend the [Electrum wallet](https://electrum.org/#download), than can be run in testnet mode by passing in `--testnet`. 
 
-
-Running Farcaster on your machine consist of: (1) running the Farcaster microservices, i.e. Farcaster Node (`farcasterd`, `walletd`, `peerd`, `swapd`, `syncerd(bitcoin)`, `syncerd(monero)`), and (2) running one Monero Wallet RPC locally to handle temporarily in-transit monero.
-
-> Don't worry you only need to start `farcasterd` once, the rest starts automatically when needed.
+## Installing and running Farcaster 
 
 Using Docker can be avoided if preferred. You can choose to run everything inside Docker or run everything outside. Find more detailed documentation [here](https://github.com/farcaster-project/farcaster-node/tree/main/doc).
 
@@ -24,13 +21,13 @@ In this guide we propose the following setup:
 - Farcaster node is installed on your machine
 - Monero Wallet RPC runs inside Docker as a temporary container (removed after use)
 
-## Install Farcaster from sources
+### Install Farcaster from sources
 
 You find all the necessary steps to install farcaster from sources [here](https://github.com/farcaster-project/farcaster-node/blob/main/doc/install-guide.md#install-from-sources).
 
 Now you should be able to run in your shell `farcasterd --help` and receives an answer. If this is not the case check that binaries compilation succeeded and their location is in your `$PATH` (see `cargo install` documentation).
 
-## Running the node
+### Running the node
 
 We first have to launch the Monero Wallet RPC daemon, then we'll start Farcaster so it can connect to it and other Bitcoin and Monero public nodes.
 
