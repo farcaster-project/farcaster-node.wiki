@@ -11,13 +11,13 @@ In this guide we will go through all the necessary steps to install and setup a 
 
 ### Testnet Wallets
 
-Get the Monero wallet cli [here](https://www.getmonero.org/downloads/#cli). Run it in stagenet mode with `./monero-wallet-cli --stagenet`. For Bitcoin testnet we recommend the [Electrum wallet](https://electrum.org/#download), than can be run in testnet mode by passing in `--testnet`. 
+Get the Monero wallet cli [here](https://www.getmonero.org/downloads/#cli). Run it in stagenet mode with `./monero-wallet-cli --stagenet`. For Bitcoin testnet we recommend the [Electrum wallet](https://electrum.org/#download) - this can be run in testnet mode by passing in `--testnet`. 
 
 ## Installing and running Farcaster 
 
 Using Docker can be avoided if preferred. You can choose to run everything inside Docker or run everything outside. Find more detailed documentation [here](https://github.com/farcaster-project/farcaster-node/tree/main/doc).
 
-In this guide we propose the following setup:
+In this guide we suggest & assume the following setup:
 - Farcaster node is installed on your machine
 - Monero Wallet RPC runs inside Docker as a temporary container (removed after use)
 
@@ -25,7 +25,7 @@ In this guide we propose the following setup:
 
 You find all the necessary steps to install farcaster from sources [here](https://github.com/farcaster-project/farcaster-node/blob/main/doc/install-guide.md#install-from-sources).
 
-Now you should be able to run in your shell `farcasterd --help` and receives an answer. If this is not the case check that binaries compilation succeeded and their location is in your `$PATH` (see `cargo install` documentation).
+Now you should be able to run in your shell `farcasterd --help` and receive an answer. If this is not the case, check that the binaries compiled successfully and their location is in your `$PATH` (see `cargo install` documentation).
 
 ### Running the node
 
@@ -59,7 +59,9 @@ First steps:
 - Get a destination Bitcoin address
 - Get a destination Monero address
 
-No matter what type of trade you choose to do, BTC->XMR or XMR->BTC, you need an address on each chain: one to receive traded funds and one in case of a refund.
+No matter what type of trade you choose to do, BTC->XMR or XMR->BTC, you need an address on each chain:
+1. a success path address to receive traded funds and
+2. a failure path address in case a refund is initiated
 
 When you have these two addresses go to the website and choose an offer that correspond to the trade you want to take. Then use `swap-cli` to start trading
 ```
@@ -70,7 +72,7 @@ You can now follow what's happening on the `farcasterd` logs in your shell and u
 ```
 swap-cli --help
 ```
-to see what subcommands are available. You might be interested by
+to see what subcommands are available. You might find the following ones useful in particular:
 - `list-swaps`
 - `needs-funding`
 - `progress`
