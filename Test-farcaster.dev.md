@@ -1,4 +1,4 @@
-**[Farcaster.dev](https://farcaster.dev) is a website for automating Farcaster offers creation and publication for test purposes (only testnet trades).**
+**[Farcaster.dev](https://farcaster.dev) is a website for automating Farcaster offers creation and publication (currently only testnet trades).**
 
 In this guide we will go through all the necessary steps to install and setup a node on your machine, choose and take a public offer listed there.
 
@@ -8,6 +8,11 @@ In this guide we will go through all the necessary steps to install and setup a 
 - Docker or access to a running Monero Wallet RPC instance
 - Access and control over some testnet bitcoin or stagenet monero
 - Access and control over a bitcoin testnet wallet and a monero stagenet wallet
+
+### Testnet Wallets
+
+Get the Monero wallet cli [here](https://www.getmonero.org/downloads/#cli). Run it in stagenet mode with `./monero-wallet-cli --stagenet`. For Bitcoin testnet we recommend the [Electrum wallet](https://electrum.org/#download), than can be run in testnet mode by passing in `--testnet`. 
+
 
 Running Farcaster on your machine consist of: (1) running the Farcaster microservices, i.e. Farcaster Node (`farcasterd`, `walletd`, `peerd`, `swapd`, `syncerd(bitcoin)`, `syncerd(monero)`), and (2) running one Monero Wallet RPC locally to handle temporarily in-transit monero.
 
