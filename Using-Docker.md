@@ -2,6 +2,30 @@ This project provide some docker images and a docker compose setup to help runni
 
 ## Docker compose
 
+You can use the Docker image [`farcasterd`](https://github.com/farcaster-project/farcaster-node/pkgs/container/farcaster-node%2Ffarcasterd) and images from the [`containers`](https://github.com/orgs/farcaster-project/packages?repo_name=containers) repo.
+
+The easiet way is to use Docker compose to run both the node and the Monero wallet. Copy and paste the following in a `docker-compose.yml` file and run `docker-compose up -d`
+
+```yaml
+version: "3.9"
+services:
+  farcasterd:
+    image: "ghcr.io/farcaster-project/farcaster-node/farcasterd:compose"
+    container_name: farcasterd
+    ports:
+      - "9735:9735"
+      - "9981:9981"
+    command: "-c /var/lib/farcaster/farcasterd.toml"
+    depends_on:
+      - "walletrpc"
+  walletrpc:
+    image: "ghcr.io/farcaster-project/containers/monero-wallet-rpc:0.18.0.0"
+    container_name: walletrpc
+    command: "/usr/bin/monero-wallet-rpc --stagenet --disable-rpc-login --wallet-dir wallets --daemon-host stagenet.community.rino.io:38081 --rpc-bind-ip 0.0.0.0 --rpc-bind-port 38083 --confirm-external-bind"
+```
+
+:mag_right: If you plan to make offer with the Docker stack make sure you understand what ports need to be open and forwarded. You might need to additionally configure your firewall to enable takers to connect.
+
 To launch `farcasterd` on your machine clone this project and run:
 
 ```
