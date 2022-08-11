@@ -1,6 +1,6 @@
 This document describe how to test a swap running both participant locally.
 
-You'll need to [build and install](../Install-guide) the node locally.
+You'll need to [build and install](./Install-guide) the node locally.
 
 We'll create two node instances and will make them running a swap, for that make sure to have access to the three services: an `electrum server`, a `monero daemon`, and a `monero rpc wallet`.
 
@@ -29,7 +29,7 @@ docker run --rm -p 38084:38084 ghcr.io/farcaster-project/containers/monero-walle
     --confirm-external-bind
 ```
 
-See [run `monero rpc wallet`](../Using-Docker#run-monero-rpc-wallet) with Docker for more details.
+See [run `monero rpc wallet`](./Using-Docker#run-monero-rpc-wallet) with Docker for more details.
 
 ## Launch `farcasterd` services
 
@@ -48,7 +48,7 @@ Then launch two `farcasterd` services:
 farcasterd --data-dir {.node01|.node02}
 ```
 
-You can use other public daemons for syncers, see [:bulb: Use public infrastructure](../Home#bulb-use-public-infrastructure) for more details.
+You can use other public daemons for syncers, see [:bulb: Use public infrastructure](./Home#bulb-use-public-infrastructure) for more details.
 
 ## Configure `swap-cli` clients
 
