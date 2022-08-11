@@ -1,4 +1,4 @@
-Follow the instruction for [`installing the node`](./doc/install-guide.md) on your machine by compiling sources or using containers. Containers might be your best bet, for a quick try.
+Follow the instruction for [`installing the node`](../Install-guide) on your machine by compiling sources or using containers. Containers might be your best bet, for a quick try.
 
 Depending on the chosen installation method:
 
@@ -138,7 +138,7 @@ Then follow your `farcasterd` logs and fund the swap with the bitcoins or monero
 
 ### Configuration
 
-`farcasterd` can be configured through a `.toml` file located by default at `~/.farcaster/farcasterd.toml` (for Linux and BSD, macOS will use `/Users/{user}/Library/Application Support/Farcaster/` and see [here](./src/opts.rs) for more platforms specific). If no file is found, `farcasterd` is launched with some default values. You can see an example [here](./farcasterd.toml).
+`farcasterd` can be configured through a `.toml` file located by default at `~/.farcaster/farcasterd.toml` (for Linux and BSD, macOS will use `/Users/{user}/Library/Application Support/Farcaster/` and see [here](./src/opts.rs) for more platforms specific). If no file is found, `farcasterd` is launched with some default values. You can see an example [here](https://github.com/farcaster-project/farcaster-node/blob/main/farcasterd.toml).
 
 **Syncers**
 

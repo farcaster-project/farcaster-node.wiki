@@ -23,7 +23,7 @@ In this guide we suggest & assume the following setup:
 
 ### Install Farcaster from sources
 
-You find all the necessary steps to install farcaster from sources [here](https://github.com/farcaster-project/farcaster-node/blob/main/doc/install-guide.md#install-from-sources).
+You find all the necessary steps to install farcaster from sources [here](../Install-guide#install-from-sources).
 
 Now you should be able to run in your shell `farcasterd --help` and receive an answer. If this is not the case, check that the binaries compiled successfully and their location is in your `$PATH` (see `cargo install` documentation).
 

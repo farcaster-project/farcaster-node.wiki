@@ -38,7 +38,7 @@ docker-compose logs -f --no-log-prefix farcasterd
 
 These commands launch a local Monero Wallet RPC and the Farcaster node, then follow the logs produced by `farcasterd`. Daemons used by the services are public testnet servers.
 
-Install `swap-cli` on your machine (follow the documentation on [build and run locally](../README.md#locally)) and run:
+Install `swap-cli` on your machine (follow the documentation on [build and run locally](../Run-local-swap)) and run:
 
 ```
 swap-cli -x "lnpz://127.0.0.1:9981/?api=esb" info
@@ -124,7 +124,7 @@ Then use the following values in `farcasterd` configuration file:
 | mainnet             | `http://localhost:18083` |
 | stagenet            | `http://localhost:38083` |
 
-Remove `--stagenet` add change `--rpc-bind-port` and `-p` values to `18083` and connect to a **mainnet** daemon host, see [:bulb: Use public infrastructure](../README.md#bulb-use-public-infrastructure) for public mainnet daemon hosts.
+Remove `--stagenet` add change `--rpc-bind-port` and `-p` values to `18083` and connect to a **mainnet** daemon host, see [:bulb: Use public infrastructure](../Home#bulb-use-public-infrastructure) for public mainnet daemon hosts.
 
 ## Connect a client
 

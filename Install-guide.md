@@ -1,4 +1,4 @@
-We provide two methods to install Farcater: compiling the software from sources or using [docker containers](https://github.com/farcaster-project/farcaster-node/wiki/Using-Docker).
+We provide two methods to install Farcater: compiling the software from sources or using [docker containers](../Using-Docker).
 
 To install Farcaster on your machine from sources you need some terminal knowledge and know how to use your package manager.
 
