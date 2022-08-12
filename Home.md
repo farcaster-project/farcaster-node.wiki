@@ -1,4 +1,4 @@
-Follow the instruction for [`installing the node`](./Install-guide) on your machine by compiling sources or using containers. Containers might be your best bet, for a quick try.
+Follow the instruction for [`installing the node`](./Install-guide) on your machine by compiling sources or using containers. For a quick, containers might be your best bet.
 
 Depending on the chosen installation method:
 
@@ -13,7 +13,7 @@ If you installed the node on your machine from sources (i.e. not using Docker) y
 
 #### Launching Monero RPC wallet
 
-First you need to run a `monero rpc wallet` to manage the moneros, if you have it already installed on your machine you can run
+First you need to run a `monero rpc wallet` to manage the moneroj. If you have it already installed on your machine you can run
 
 ```
 monero-wallet-rpc --stagenet --rpc-bind-port 38083\
@@ -37,7 +37,7 @@ docker run --rm -p 38083:38083 ghcr.io/farcaster-project/containers/monero-walle
 
 #### Launching `farcasterd`
 
-Now that you have a working Monero RPC wallet to connect you can launch the node, and follow the logs to see what's appening.
+Now that you have a working Monero RPC wallet to connect you can launch the node, and follow the logs to see what's happening.
 
 ```
 farcasterd
@@ -59,13 +59,13 @@ Run `help` command for more details about available commands.
 
 Commands you should know: `swap-cli info` gives a genaral overview of the node, `swap-cli ls` lists the ongoing swaps and `swap-cli progress <swap_id>` give the state of a given swap.
 
-With those commands and farcasterd logs you should be able to follow your swaps.
+With those commands and `farcasterd` logs you should be able to follow your swaps.
 
-Checkout the documentaion on [how to use the node](#usage) to learn how to make and take offers.
+Checkout the documentation on [how to use the node](#usage) to learn how to make and take offers.
 
 ### Run with docker
 
-If you did use Docker you are already all set up. Run `docker-compose up -d` if you haven't yet, and the node and the wallet will start running. You can interact with `farcasterd` container using the cli via
+If you did use Docker you are already all set up. Run `docker-compose up -d` if you haven't yet, and the node and the wallet will start running. You can interact with the `farcasterd` container using the cli via
 
 ```
 docker-compose exec farcasterd swap-cli info
@@ -73,7 +73,7 @@ docker-compose exec farcasterd swap-cli info
 
 Commands you should know: `swap-cli info` gives a genaral overview of the node, `swap-cli ls` lists the ongoing swaps and `swap-cli progress <swap_id>` gives the state of a given swap.
 
-With those commands and farcasterd logs (attach to the log with `docker-compose logs -f --no-log-prefix farcasterd`), you should be able to follow your swaps.
+With those commands and `farcasterd` logs (attach to the log with `docker-compose logs -f --no-log-prefix farcasterd`), you should be able to follow your swaps.
 
 Check out the documentation on [configuration](#configuration) for more advanced setups.
 
@@ -81,7 +81,7 @@ Check out the documentation on [configuration](#configuration) for more advanced
 
 :rotating_light: **The following section focus on how to use the Farcaster Node to propose and run atomic swaps. Keep in mind that this software remains experimental and should not be used on mainnet or with real money.**
 
-When `farcasterd` is up & running and `swap-cli` is configured to connect and control it, you can make offers and/or take offers. An offer encapsulate informations about a trade of Bitcoin and Monero. One will make :hammer: an offer, e.g. a market maker, and one will try to take :moneybag: the offer. Below are the commands to use to either `make` an offer or `take` one.
+When `farcasterd` is up & running and `swap-cli` is configured to connect and control it, you can make offers and/or take offers. An offer encapsulates informations about a trade of Bitcoin and Monero. One will make :hammer: an offer, e.g. a market maker, and one will try to take :moneybag: the offer. Below are the commands to use to either `make` an offer or `take` one.
 
 If you just want to take a public offer, you may jump to [Take the offer](#:moneybag:-take-the-offer).
 
