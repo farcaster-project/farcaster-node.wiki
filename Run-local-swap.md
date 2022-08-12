@@ -1,4 +1,4 @@
-This document describe how to test a swap running both participant locally.
+This document describes how to test a swap running both participants locally.
 
 You'll need to [build and install](./Install-guide) the node locally.
 
@@ -61,7 +61,7 @@ alias swap2-cli="swap-cli -d .node02"
 
 ## Access to assets
 
-You need to have access to Bitcoin (testnet) and Monero (stagenet) test coins, use your wallet of choice. You just need a way to fund the swap in bitcoins and moneros.
+You need to have access to Bitcoin (testnet) and Monero (stagenet) test coins, use your wallet of choice. You just need a way to fund the swap in bitcoins and moneroj.
 
 ## Make the offer
 
@@ -78,7 +78,7 @@ The command will create a public offer based on the chosen parameters, spin up a
 
 This public offer should be shared by maker with taker. It also contains information on how to connect to maker (in that case `127.0.0.1:9735`). Additionally, it adds the public offers to the set of public offers in `farcasterd` that will be later used to initiate the swap upon takers requests.
 
-To get a detailed explaination of make and more details on all possible arguments you can change run `swap1-cli make --help`.
+To get a detailed explaination of make and more details on all possible arguments you can run `swap1-cli make --help`.
 
 ## Take an offer
 
