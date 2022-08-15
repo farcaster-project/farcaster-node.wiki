@@ -4,7 +4,7 @@ You'll need to [build and install](./Install-guide) the node locally.
 
 We'll create two node instances and will make them running a swap, for that make sure to have access to the three services: an `electrum server`, a `monero daemon`, and a `monero rpc wallet`.
 
-## Run `monero rpc wallet` with Docker
+## Run monero rpc wallet with Docker
 
 :warning: You should run two containers, one for each `farcasterd` services, choose different ports and modify `--rpc-bind-port` and `-p` values accordingly. Pull the latest image and launch two containers:
 
@@ -31,7 +31,7 @@ docker run --rm -p 38084:38084 ghcr.io/farcaster-project/containers/monero-walle
 
 See [run `monero rpc wallet`](./Using-Docker#run-monero-rpc-wallet) with Docker for more details.
 
-## Launch `farcasterd` services
+## Launch farcasterd services
 
 We will start two daemons with different data directories (`.node01` and `.node02`). First configure both node (with config files `.node01/farcasterd.toml` and `.node02/farcasterd.toml`) to use the two different monero rpc wallets you previously started and change the port for `monero_rpc_wallet` accordingly:
 
@@ -50,7 +50,7 @@ farcasterd --data-dir {.node01|.node02}
 
 You can use other public daemons for syncers, see [:bulb: Use public infrastructure](./Home#bulb-use-public-infrastructure) for more details.
 
-## Configure `swap-cli` clients
+## Configure swap-cli clients
 
 For simplicity you can create two aliases for the `swap-cli`, you will use them to make and take offers:
 
