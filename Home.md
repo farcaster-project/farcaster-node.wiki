@@ -1,11 +1,11 @@
-You can choose to run the node on your machine directly or inside containers. For a quick setup, containers might be your best bet assuming you already have Docker setup.
+You can choose to run the node directly on your machine or inside some containers. For a quick setup, containers might be your best bet assuming you already have Docker setup.
 
 Depending on the chosen installation method:
 
 - you now have to continue to [run on your machine](#run-on-your-machine)
 - or continue to [run with docker](#run-with-docker)
 
-They provide instructions on how to launch the swap node, codenamed `farcasterd`.
+They provide instructions on how to launch the swap node, codenamed `farcasterd`, and interact with it with `swap-cli`.
 
 ## Run on your machine
 
