@@ -1,4 +1,4 @@
-Follow the instruction for [`installing the node`](./Install-guide) on your machine by compiling sources or using containers. For a quick, containers might be your best bet.
+Follow the instruction for [installing the node](./Install-guide) on your machine by compiling sources or using containers. For a quick, containers might be your best bet.
 
 Depending on the chosen installation method:
 
