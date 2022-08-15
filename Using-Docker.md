@@ -101,7 +101,7 @@ Stop the container with `ctrl+c` or `docker stop farcaster_node`.
 
 :warning: this exposes the control bus on the host, only intended for debugging or on a trusted network.
 
-## Run `monero rpc wallet`
+## Run monero rpc wallet
 
 :mega: No monero are stored long-term in this wallet, the wallet is only used to detect locking and sweep to the specified external Monero address given in parameter at the beginning of the swap! Data needed to create this Monero wallet are managed by farcaster.
 
