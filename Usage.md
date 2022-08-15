@@ -2,7 +2,7 @@
 
 When `farcasterd` is up & running and `swap-cli` is configured to connect and control it, you can make offers and/or take offers. An offer encapsulates informations about a trade of Bitcoin and Monero. One will make :hammer: an offer, e.g. a market maker, and one will try to take :moneybag: the offer. Below are the commands to use to either `make` an offer or `take` one.
 
-If you just want to take a public offer, you may jump to [Take the offer](#:moneybag:-take-the-offer).
+If you just want to take a public offer, you may jump to [Take the offer](#moneybag-take-the-offer).
 
 ## :hammer: Make an offer
 
