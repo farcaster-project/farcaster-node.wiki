@@ -49,19 +49,19 @@ farcasterd
 
 Once `farcasterd` is up & running you can issue commands to control its actions with a client. For the time being, only one client is provided within this repo: `swap-cli`.
 
-If you launched `farcasterd` with the default paramters (the `--data-dir` argument or `-d`), `swap-cli` will be able to connect to `farcasterd` without further configuration. You can get informations about the node with
+If you launched `farcasterd` with the default paramters (the `--data-dir` argument or `-d` will point to the default folder `.farcaster` in you home folder), `swap-cli` will be able to connect to `farcasterd` without further configuration. You can get informations about the node with
 
 ```
 swap-cli info
 ```
 
-Run `help` command for more details about available commands.
+Run `swap-cli help` command for more details about available commands.
 
 Commands you should know: `swap-cli info` gives a genaral overview of the node, `swap-cli ls` lists the ongoing swaps and `swap-cli progress <swap_id>` give the state of a given swap.
 
 With those commands and `farcasterd` logs you should be able to follow your swaps.
 
-Checkout the documentation on [how to use the node](#usage) to learn how to make and take offers.
+Check out the documentation on configuration and usage for more advanced setups and to learn how to make and take offers.
 
 ## Run with docker
 
@@ -75,7 +75,7 @@ Commands you should know: `swap-cli info` gives a genaral overview of the node, 
 
 With those commands and `farcasterd` logs (attach to the log with `docker-compose logs -f --no-log-prefix farcasterd`), you should be able to follow your swaps.
 
-Check out the documentation on configuration for more advanced setups.
+Check out the documentation on configuration and usage for more advanced setups and to learn how to make and take offers.
 
 ## Configuration
 
