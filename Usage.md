@@ -43,7 +43,7 @@ Follow your `farcasterd` logs (**you can fine tune your log with `RUST_LOG` envi
 
 ## :moneybag: Take the offer
 
-Taking a public offer is a much simpler process: all you need is a running node (doesn't require to know your network topology), an encoded public offer, a Bitcoin address and a Monero address to receive assets, again as a refund or as a payment depending on your swap role and if the swap completes.
+Taking a public offer is a much simpler process: all you need is a running node (doesn't require to know your network topology), an encoded public offer, a Bitcoin address and a Monero address to receive assets or refund, depending on your swap role and if the swap completes.
 
 ```
 swap-cli take --btc-addr tb1qmcku4ht3tq53tvdl5hj03rajpdkdatd4w4mswx\
@@ -51,6 +51,8 @@ swap-cli take --btc-addr tb1qmcku4ht3tq53tvdl5hj03rajpdkdatd4w4mswx\
     --offer {offer}
 ```
 
-The cli will ask you to validate the offer's specifics (amounts, assets, etc.). You can use the flag of interest `--without-validation` or `-w` for externally validated automated setups.
+The cli will ask you to validate the offer's specifics (amounts, assets, etc.).
+
+:mag_right: You can use the flag of interest `--without-validation` or `-w` for externally validated automated setups.
 
 Then follow your `farcasterd` logs and fund the swap with the bitcoins or moneroj when it asks so. At the end of the swap, you should receive the counterparty's assets.
