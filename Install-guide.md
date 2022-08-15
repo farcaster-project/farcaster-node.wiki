@@ -1,6 +1,4 @@
-We provide two methods to install Farcater: compiling the software from sources or using [docker containers](./Using-Docker).
-
-To install Farcaster on your machine from sources you need some terminal knowledge and know how to use your package manager.
+To install the Farcaster stack on your machine from sources you need some terminal knowledge and know how to use your package manager. We provide an example for Debian/Ubuntu Linux flavors, Arch Linux and macOS, but you should be able to derive the requirements for your platform quite easily. 
 
 ## Install from sources
 
