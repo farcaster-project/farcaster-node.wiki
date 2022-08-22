@@ -43,7 +43,7 @@ docker run --rm -p 38083:38083 ghcr.io/farcaster-project/containers/monero-walle
 
 Start Farcaster node in a second terminal
 ```
-farcasterd -vv
+farcasterd
 ```
 
 Use the cli to query `farcasterd`
