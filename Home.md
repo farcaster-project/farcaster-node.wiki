@@ -22,7 +22,7 @@ monero-wallet-rpc --stagenet --rpc-bind-port 38083\
     --wallet-dir ~/.fc_monero_wallets
 ```
 
-or you can use one of our Docker images as described [here](https://github.com/farcaster-project/farcaster-node/wiki/Using-Docker#run-monero-rpc-wallet).
+or you can use one of our Docker images as described [here](./Using-Docker#run-the-monero-rpc-wallet).
 
 Now that you have a working Monero RPC wallet to connect you can launch the node, and follow the logs to see what's happening. Launch the node with
 
@@ -50,7 +50,7 @@ Check out the documentation on configuration and usage for more advanced setups 
 
 ## Run with docker
 
-If you did use Docker you are already all set up, check out [Using Docker](https://github.com/farcaster-project/farcaster-node/wiki/Using-Docker) for more details. Run `docker-compose up -d` if you haven't yet, and the node and the wallet will start running. You can interact with the `farcasterd` container using the cli already setup inside the container via
+If you did use Docker you are already all set up, check out [Using Docker](./Using-Docker) for more details. Run `docker-compose up -d` if you haven't yet, and the node and the wallet will start running. You can interact with the `farcasterd` container using the cli already setup inside the container via
 
 ```
 docker-compose exec farcasterd swap-cli info
