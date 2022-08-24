@@ -15,17 +15,18 @@ Get the Monero wallet cli [here](https://www.getmonero.org/downloads/#cli). Run 
 
 ## Installing and running Farcaster 
 
-[Using Docker](./Using-Docker) can be avoided if preferred. You can choose to run everything inside Docker or run everything outside. Checkout the [Install guide](Install-guide).
+[Using Docker](./Using-Docker) can be avoided if preferred. You can choose to run everything inside Docker or run everything outside, for that checkout the [Install guide](Install-guide).
 
 In this guide we suggest & assume the following setup:
-- Farcaster node is installed on your machine
+
+- Farcaster node & swap cli are installed on your machine
 - Monero Wallet RPC runs inside Docker as a temporary container (removed after use)
 
 ### Install Farcaster from sources
 
-You find all the necessary steps to install farcaster from sources [here](../Install-guide#install-from-sources).
+You find all the necessary steps to install farcaster from sources [here](./Install-guide#install-from-sources).
 
-Now you should be able to run in your shell `farcasterd --help` and receive an answer. If this is not the case, check that the binaries compiled successfully and their location is in your `$PATH` (see `cargo install` documentation).
+Now you should be able to run in your shell `farcasterd --help` and `swap-cli --help` and receive answers. If this is not the case, check that the binaries compiled successfully and their location is in your `$PATH` (see `cargo install` documentation).
 
 ### Running the node
 
@@ -33,7 +34,7 @@ We first have to launch the Monero Wallet RPC daemon, then we'll start Farcaster
 
 Start the Monero Wallet RPC daemon container
 ```
-docker run --rm -p 38083:38083 ghcr.io/farcaster-project/containers/monero-wallet-rpc:latest\
+docker run --rm -p 38083 ghcr.io/farcaster-project/containers/monero-wallet-rpc:latest\
     /usr/bin/monero-wallet-rpc --stagenet\
     --disable-rpc-login --wallet-dir wallets\
     --daemon-host stagenet.community.rino.io:38081\
@@ -74,5 +75,5 @@ swap-cli --help
 ```
 to see what subcommands are available. You might find the following ones useful in particular:
 - `list-swaps`
-- `needs-funding`
-- `progress`
+- `needs-funding <btc|xmr>`
+- `progress <swap>`
