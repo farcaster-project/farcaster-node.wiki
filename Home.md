@@ -64,7 +64,7 @@ Check out the documentation on configuration and usage for more advanced setups 
 
 ## Configuration
 
-`farcasterd` can be configured through a `.toml` file located by default at `~/.farcaster/farcasterd.toml` (for Linux and BSD, macOS will use `/Users/{user}/Library/Application Support/Farcaster/` and see [here](https://github.com/farcaster-project/farcaster-node/blob/main/src/opts.rs) for more platforms specific). If no file is found, `farcasterd` is launched with some default values. You can see an example [here](https://github.com/farcaster-project/farcaster-node/blob/main/farcasterd.toml).
+`farcasterd` can be configured through a `.toml` file located by default at `~/.farcaster/farcasterd.toml` (for Linux and BSD, macOS will use `/Users/{user}/Library/Application Support/Farcaster/`). If no file is found, `farcasterd` is launched with some default values. You can see an example [here](https://github.com/farcaster-project/farcaster-node/blob/main/farcasterd.toml).
 
 **Syncers**
 
