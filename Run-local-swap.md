@@ -29,7 +29,7 @@ docker run --rm -p 38084:38084 ghcr.io/farcaster-project/containers/monero-walle
     --confirm-external-bind
 ```
 
-See [run `monero rpc wallet`](./Using-Docker#run-monero-rpc-wallet) with Docker for more details.
+See [run the Monero rpc wallet](./Using-Docker#run-the-monero-rpc-wallet) with Docker for more details.
 
 ## Launch farcasterd services
 
