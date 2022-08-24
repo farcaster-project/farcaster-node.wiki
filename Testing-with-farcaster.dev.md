@@ -15,7 +15,7 @@ Get the Monero wallet cli [here](https://www.getmonero.org/downloads/#cli). Run 
 
 ## Installing and running Farcaster 
 
-Using Docker can be avoided if preferred. You can choose to run everything inside Docker or run everything outside. Find more detailed documentation [here](https://github.com/farcaster-project/farcaster-node/tree/main/doc).
+[Using Docker](./Using-Docker) can be avoided if preferred. You can choose to run everything inside Docker or run everything outside. Checkout the [Install guide](Install-guide).
 
 In this guide we suggest & assume the following setup:
 - Farcaster node is installed on your machine
