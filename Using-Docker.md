@@ -4,7 +4,12 @@ This project provides some docker images and a docker compose setup to help runn
 
 You can use the Docker image [`farcasterd`](https://github.com/farcaster-project/farcaster-node/pkgs/container/farcaster-node%2Ffarcasterd) and images from the [`containers`](https://github.com/orgs/farcaster-project/packages?repo_name=containers) repo.
 
-The easiest way is to use `docker-compose` to run both the node and the Monero wallet. Check our example in `compose/docker-compose.yml` file or clone the repo and run `cd compose && docker-compose up -d`.
+The easiest way is to use `docker-compose` to run both the node and the Monero wallet. Check our example in `compose/docker-compose.yml` file or clone the repo and run:
+
+```
+cd compose
+docker-compose up -d
+```
 
 :mag_right: If you plan to make offer with the Docker stack make sure you understand what ports need to be open and reachable on your host and exposed from the container (port `9735` is exposed in the provided compose file). You might need to additionally configure your firewall to enable takers to connect.
 
