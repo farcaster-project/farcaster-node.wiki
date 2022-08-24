@@ -2,7 +2,21 @@
 
 When `farcasterd` is up & running and `swap-cli` is configured to connect and control it, you can make offers and/or take offers. An offer encapsulates informations about a trade of Bitcoin and Monero. One will make :hammer: an offer, e.g. a market maker, and one will try to take :moneybag: the offer. Below are the commands to use to either `make` an offer or `take` one.
 
-If you just want to take a public offer, you may jump to [Take the offer](#moneybag-take-the-offer).
+## :moneybag: Take the offer
+
+Taking a public offer is a much simpler process: all you need is a running node (doesn't require to know your network topology), an encoded public offer, a Bitcoin address and a Monero address to receive assets or refund, depending on your swap role and if the swap completes.
+
+```
+swap-cli take --btc-addr tb1qmcku4ht3tq53tvdl5hj03rajpdkdatd4w4mswx\
+    --xmr-addr 54EYTy2HYFcAXwAbFQ3HmAis8JLNmxRdTC9DwQL7sGJd4CAUYimPxuQHYkMNg1EELNP85YqFwqraLd4ovz6UeeekFLoCKiu\
+    --offer {offer}
+```
+
+The cli will ask you to validate the offer's specifics (amounts, assets, etc.).
+
+:mag_right: You can use the flag of interest `--without-validation` or `-w` for externally validated automated setups.
+
+Then follow your `farcasterd` logs and fund the swap with the bitcoins or moneroj when it asks so. At the end of the swap, you should receive the counterparty's assets.
 
 ## :hammer: Make an offer
 
@@ -40,19 +54,3 @@ So maker must make sure her router allows external connections to that port.
 The `make` command will output an encoded **public offer** that can be shared with potential takers. As a maker, your `farcasterd` registers this public offer, and waits for someone to connect through `peerd` and take the offer. A taker in her turn takes the offer and initiates a swap with the maker.
 
 Follow your `farcasterd` logs (**you can fine tune your log with `RUST_LOG` environment variable, e.g. `RUST_LOG="farcaster_node=debug,microservices=debug"`**) and fund the swap with the bitcoins or moneroj when the log asks for this. At the end coins are swapped successfully, or - less ideally - refunded. We currently offer no manual cancel functionality. We offer progress through `swap-cli progress {swapid}`. To list the swapids of the running swaps, use `swap-cli ls`.
-
-## :moneybag: Take the offer
-
-Taking a public offer is a much simpler process: all you need is a running node (doesn't require to know your network topology), an encoded public offer, a Bitcoin address and a Monero address to receive assets or refund, depending on your swap role and if the swap completes.
-
-```
-swap-cli take --btc-addr tb1qmcku4ht3tq53tvdl5hj03rajpdkdatd4w4mswx\
-    --xmr-addr 54EYTy2HYFcAXwAbFQ3HmAis8JLNmxRdTC9DwQL7sGJd4CAUYimPxuQHYkMNg1EELNP85YqFwqraLd4ovz6UeeekFLoCKiu\
-    --offer {offer}
-```
-
-The cli will ask you to validate the offer's specifics (amounts, assets, etc.).
-
-:mag_right: You can use the flag of interest `--without-validation` or `-w` for externally validated automated setups.
-
-Then follow your `farcasterd` logs and fund the swap with the bitcoins or moneroj when it asks so. At the end of the swap, you should receive the counterparty's assets.
