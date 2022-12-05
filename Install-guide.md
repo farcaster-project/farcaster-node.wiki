@@ -11,7 +11,7 @@ curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
 source $HOME/.cargo/env
 ```
 
-Install from [crates.io](https://crates.io/crates/farcaster_node) (`--force` is used to update)
+Install from [crates.io](https://crates.io/crates/farcaster_node)
 
 ```
 cargo install farcaster_node --force
