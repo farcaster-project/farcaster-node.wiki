@@ -48,3 +48,10 @@ Install [Homebrew](https://brew.sh/) and [Rust](https://www.rust-lang.org/tools/
 brew install cmake
 ```
 
+### Nix(OS)
+If you have the nix package manager installed, simply run
+```
+nix-shell shell.nix --pure
+```
+in the `farcaster-node` root directory. Running in `--pure` mode prevents contaminating the build environment with your local setup.
+
